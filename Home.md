@@ -1,7 +1,9 @@
-# Welcome to the Microwave-Transmitter wiki!
-![MW TX](https://github.com/PeraZver/Microwave-Transmitter/blob/master/HW/Transmitter.jpg)
+# Welcome to the Microwavino wiki!
 
-This wiki tends to provide more details on HW and SW design of Microwave transmitter. 
+![Microwavino](https://github.com/PeraZver/Microwavino/blob/master/HW/Microwavino.jpg)
+
+
+This wiki tends to provide more details on HW and SW design of Microwavino. 
 
  * [[Hardware|Hardware]] 
  * [[Software|Software]] 

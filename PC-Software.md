@@ -13,7 +13,6 @@ Use following commands:
   * `e` - activate RF output
   * `d` - deactivate RF output
   * `px` - sets the power of RF output, where {x} can be 1,2,3 or 4.
-  * `fx` - selects the filter, where {x} can be 1,2,3 or 4.
 
 To change frequency settings, use following commands:
   * `N x` - set integer divider where x is between 16 and 65535.
@@ -24,7 +23,7 @@ To change frequency settings, use following commands:
 
 Frequency can be easily set by two functions
   * `FINT x` - set sets frequency x in integer mode
-  * `FFRA x` - set sets frequency x in fractional mode
+  * `FFRAC x` - set sets frequency x in fractional mode
 
 Special spice is function `sweep`, that enables sweep of every parameter (but will work only with F and N):
- * `sweep x a b dt` - x can be N or F, a is lower limit, b is the upper and dt is time resolution in ms.
+ * `sweep x a b [dt]` - x can be N or F, a is lower limit, b is the upper and dt is time resolution in ms. Default value of dt is 1 ms.

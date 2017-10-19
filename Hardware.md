@@ -16,10 +16,10 @@ For the sake of costs, I managed to squeeze whole design onto a two-layer PCB. I
 
 ## RF Routing
 
-The most sensitive part of PCB layout are microwave traces. These need to be routed with special care and well shielded. I decided to go for the so called planar waveguide topology on the top layer and used Saturn PCB calculator for dimensioning. Knowing that layer thickness is 0.8 mm, to get 50 Ω line I'd need 1 mm wide conductor with 0.2 mm gap. It is important to have solid noninterrupted return (GND) plane beneath the RF tracks on the bottom layer. I did via stitching at the PCB edge and next to the waveguide to achieve the best possible shielding. 
+The most sensitive part of PCB layout are microwave traces. These need to be routed with special care and well shielded. I decided to go for the so called planar waveguide topology on the top layer and used Saturn PCB calculator for dimensioning. Knowing that layer thickness is 0.8 mm, to get 50 Ω line I'd need 1 mm wide conductor with 0.2 mm gap. It is important to have solid non-interrupted return (GND) plane beneath the RF tracks on the bottom layer. I did via stitching at the PCB edge and next to the waveguide to achieve the best possible shielding. 
 
-I am not really happy with the way RF has been made (QFN pads very close to each other and routing to SMA connector makes discontinuous trace), but I tried to make the trace as short as possible so, hopefully, the losses won't be *that big*.
+I am not really happy with the way RF has been made (QFN pads very close to each other and routing to SMA connector makes discontinuous trace), but I tried to make the trace as short as possible so, hopefully, the losses won't be *that big*. I ended up with a 0.25 mm wide and 5 mm long track to the decoupling capacitor and 1.25 mm wide/4 mm long pad of the SMA connector. This definitely isn't 50 Ω transmission line. Simple analysis shows that first line is 85Ω, and second one is 38Ω line. But, luckily, neither is long significant portion of wavelength, even at 6 GHz, maximum is 10% of lambda. Maximum reflection, at 6 GHz, is 0.29, while at some moderately high frequency (2 GHz) it is 0.07.
 
 ## Power
 
-Expected power consumption is around 200 mA, so power traces are made to be 0.5 mm wide. 
+Expected power consumption is around 200 mA, so power traces are made to be 0.5 mm wide. Power is provided by 5V USB port.
